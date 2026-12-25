@@ -33,10 +33,10 @@
           <span>Quick Jump</span>
           <kbd class="mono">⌘K</kbd>
         </button>
-        <button type="button" class="btn-primary" id="open-cv-top">
+        <a href="cv/Maira_CV.pdf" download="Maira_CV.pdf" class="btn-primary" id="open-cv-top">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
-          <span>Maira CV</span>
-        </button>
+          <span>Download CV</span>
+        </a>
       </div>
     </div>
   </header>
@@ -51,10 +51,10 @@
             Final-year Computer Science student at IBA Karachi shipping production web platforms, Microsoft Entra/SAS cloud architectures, and tested AI pipelines. I use AI tools every day, and verify every output against automated tests, schemas, and source facts.
           </p>
           <div class="hero-cta">
-            <button type="button" class="btn-primary btn-lg" id="open-cv-hero">
+            <a href="cv/Maira_CV.pdf" download="Maira_CV.pdf" class="btn-primary btn-lg" id="open-cv-hero">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
-              <span>Maira CV (PDF)</span>
-            </button>
+              <span>Download CV</span>
+            </a>
             <a href="#sandboxes" class="btn-secondary btn-lg">Try Interactive Lab</a>
             <button type="button" class="btn-secondary btn-lg copy-btn" id="copy-email-btn" data-copy="mairaaijaz7@gmail.com">
               <span class="copy-icon-wrap state-swap" aria-hidden="true">
@@ -471,7 +471,7 @@
     <div class="wrap foot-inner">
       <div>Maira Aijaz · Karachi, Pakistan · Graduating June 2027</div>
       <div class="foot-links">
-        <a href="cv/Maira_CV.pdf" target="_blank">Maira CV</a>
+        <a href="cv/Maira_CV.pdf" download="Maira_CV.pdf">Download CV</a>
         <a href="https://www.linkedin.com/in/maira-aijaz-717836379/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
@@ -491,39 +491,11 @@
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
       <span>Work</span>
     </a>
-    <button type="button" class="dock-item" id="open-cv-dock">
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+    <a href="cv/Maira_CV.pdf" download="Maira_CV.pdf" class="dock-item" id="open-cv-dock">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
       <span>CV</span>
-    </button>
+    </a>
   </nav>
-
-  <!-- Native Vaul-style Bottom Sheet / Desktop Modal: CV Hub -->
-  <div class="sheet-backdrop" id="cv-sheet-backdrop" data-open="false" aria-hidden="true">
-    <div class="sheet" id="cv-sheet" role="dialog" aria-modal="true" aria-labelledby="cv-sheet-title">
-      <div class="drag-handle" id="cv-drag-handle" aria-hidden="true"></div>
-      <div class="sheet-head">
-        <div>
-          <h3 id="cv-sheet-title">Maira CV</h3>
-          <p class="sheet-sub">Software, Cloud &amp; AI Engineer · 1-Page ATS PDF</p>
-        </div>
-        <button type="button" class="close-btn" id="close-cv-sheet" aria-label="Close Maira CV">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
-      <div class="sheet-body">
-        <a class="cv-option" href="cv/Maira_CV.pdf" target="_blank">
-          <div>
-            <strong>Maira CV</strong>
-            <span>Software, Cloud &amp; AI Engineering · Graphite Edition</span>
-          </div>
-          <span class="mono cv-dl">
-            <span>PDF</span>
-            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-          </span>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <!-- Instant Keyboard Command Palette (⌘K) -->
   <div class="cmd-backdrop" id="cmd-backdrop" hidden>
@@ -534,7 +506,7 @@
         <li><button type="button" data-action="scroll" data-target="#projects">Browse Projects Archive</button></li>
         <li><button type="button" data-action="scroll" data-target="#experience">View Experience Timeline</button></li>
         <li><button type="button" data-action="scroll" data-target="#research">ICICT 2027 Paper &amp; Awards</button></li>
-        <li><button type="button" data-action="cv">Download Maira CV (PDF)</button></li>
+        <li><button type="button" data-action="cv">Download CV (PDF)</button></li>
         <li><button type="button" data-action="copy-email">Copy Email (mairaaijaz7@gmail.com)</button></li>
       </ul>
     </div>

@@ -341,20 +341,24 @@ document.querySelectorAll('.acc-trigger').forEach((btn) => {
 const cvBackdrop = document.getElementById('cv-sheet-backdrop');
 const cvSheet = document.getElementById('cv-sheet');
 function openCvSheet() {
+  if (!cvBackdrop || !cvSheet) return;
   cvSheet.style.transform = '';
   cvSheet.style.transition = '';
   cvBackdrop.setAttribute('data-open', 'true');
   cvBackdrop.setAttribute('aria-hidden', 'false');
 }
 function closeCvSheet() {
+  if (!cvBackdrop || !cvSheet) return;
   cvSheet.style.transform = '';
   cvSheet.style.transition = '';
   cvBackdrop.setAttribute('data-open', 'false');
   cvBackdrop.setAttribute('aria-hidden', 'true');
 }
-document.getElementById('open-cv-top')?.addEventListener('click', openCvSheet);
-document.getElementById('open-cv-hero')?.addEventListener('click', openCvSheet);
-document.getElementById('open-cv-dock')?.addEventListener('click', openCvSheet);
+['open-cv-top', 'open-cv-hero', 'open-cv-dock'].forEach((id) => {
+  document.getElementById(id)?.addEventListener('click', () => {
+    showToast('Downloading Maira_CV.pdf...');
+  });
+});
 document.getElementById('close-cv-sheet')?.addEventListener('click', closeCvSheet);
 cvBackdrop?.addEventListener('click', (e) => {
   if (e.target === cvBackdrop) closeCvSheet();
@@ -451,7 +455,15 @@ document.querySelectorAll('#cmd-list button').forEach((btn) => {
     const act = btn.dataset.action;
     closeCmd();
     if (act === 'scroll') document.querySelector(btn.dataset.target)?.scrollIntoView();
-    if (act === 'cv') openCvSheet();
+    if (act === 'cv') {
+      const a = document.createElement('a');
+      a.href = 'cv/Maira_CV.pdf';
+      a.download = 'Maira_CV.pdf';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast('Downloading Maira_CV.pdf...');
+    }
     if (act === 'copy-email') triggerCopy(copyEmailBtn, 'mairaaijaz7@gmail.com', 'Copied: mairaaijaz7@gmail.com');
   });
 });
