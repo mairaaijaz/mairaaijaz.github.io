@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#FCFCFC" />
+  <meta name="color-scheme" content="light" />
+  <title>Maira Aijaz · Software, Cloud &amp; AI Engineer</title>
+  <meta name="description" content="Final-year CS student at IBA Karachi ('27). Interactive portfolio showcasing Azure cloud security, production full-stack healthcare systems, and verified AI pipelines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Maira Aijaz Home">
+        <span class="brand-mark">MA</span>
+        <span class="brand-name">Maira Aijaz</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#sandboxes" data-spy="sandboxes">Live Lab</a>
+        <a href="#projects" data-spy="projects">Projects</a>
+        <a href="#experience" data-spy="experience">Experience</a>
+        <a href="#research" data-spy="research">Research</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="cmd-btn" id="open-cmd" aria-label="Open quick command palette">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Quick Jump</span>
+          <kbd class="mono">⌘K</kbd>
+        </button>
+        <button type="button" class="btn-primary" id="open-cv-top">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+          <span>CV Hub</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Live Verification Telemetry -->
+    <section class="hero" id="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>I build software, Azure cloud &amp; AI systems, and <span class="accent-text">prove they work.</span></h1>
+          <p class="hero-sub">
+            Final-year Computer Science student at IBA Karachi shipping production web platforms, Microsoft Entra/SAS cloud architectures, and tested AI pipelines. I use AI tools every day, and verify every output against automated tests, schemas, and source facts.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn-primary btn-lg" id="open-cv-hero">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+              <span>Download CVs (PDF)</span>
+            </button>
+            <a href="#sandboxes" class="btn-secondary btn-lg">Try Interactive Lab</a>
+            <button type="button" class="btn-secondary btn-lg copy-btn" id="copy-email-btn" data-copy="mairaaijaz7@gmail.com">
+              <span class="copy-icon-wrap state-swap" aria-hidden="true">
+                <svg class="icon icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="copy-label">Copy Email</span>
+            </button>
+          </div>
+          <div class="hero-meta">
+            <span>IBA Karachi · BS Computer Science '27</span>
+            <span>·</span>
+            <span>Karachi, Pakistan</span>
+            <span>·</span>
+            <a href="https://www.linkedin.com/in/maira-aijaz-717836379/" target="_blank" rel="noopener" class="inline-link">
+              <span>linkedin.com/in/mairaaijaz</span>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="telemetry-card" aria-label="Verified Engineering Telemetry">
+          <div class="telemetry-head">
+            <span class="mono">VERIFICATION_TELEMETRY</span>
+            <span class="mono status-ok">ALL CHECKS VERIFIED</span>
+          </div>
+          <div class="telemetry-list">
+            <a href="#sandboxes" class="tele-row" data-jump-tab="hew">
+              <div>
+                <div class="tele-key mono">HEW_CLINIC_CI</div>
+                <div class="tele-desc">4-branch healthcare PWA + rollback</div>
+              </div>
+              <span class="tele-val mono ok">200+ PASS</span>
+            </a>
+            <a href="#sandboxes" class="tele-row" data-jump-tab="aura">
+              <div>
+                <div class="tele-key mono">AURA_FACT_CHECK</div>
+                <div class="tele-desc">36-layout benchmark drift audit</div>
+              </div>
+              <span class="tele-val mono ok">14/14 CAUGHT</span>
+            </a>
+            <a href="#sandboxes" class="tele-row" data-jump-tab="azure">
+              <div>
+                <div class="tele-key mono">AZURE_NOTES_SAS</div>
+                <div class="tele-desc">Entra ID + 15m view-only lock</div>
+              </div>
+              <span class="tele-val mono info">ENFORCED</span>
+            </a>
+            <a href="#research" class="tele-row">
+              <div>
+                <div class="tele-key mono">ICICT_2027_PAPER</div>
+                <div class="tele-desc">SecureCode-FL · Springer LNNS</div>
+              </div>
+              <span class="tele-val mono ok">ACCEPTED</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Engineering Sandboxes -->
+    <section id="sandboxes" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Test the actual mechanisms</h2>
+          <p class="sec-note">Click through live client-side simulations of the access-control, fact-checking, and PII-redaction systems I built.</p>
+        </div>
+
+        <div class="sandbox-tabs" role="tablist" aria-label="Interactive engineering sandboxes">
+          <span class="pill-indicator" aria-hidden="true"></span>
+          <button type="button" class="sandbox-tab active" role="tab" aria-selected="true" data-tab="azure">Azure Entra + 15m SAS</button>
+          <button type="button" class="sandbox-tab" role="tab" aria-selected="false" data-tab="aura">Aura UI Drift Checker</button>
+          <button type="button" class="sandbox-tab" role="tab" aria-selected="false" data-tab="hew">MedAssist PII + HEW RTL</button>
+        </div>
+
+        <!-- Sandbox 1: Azure Entra ID + 15m SAS -->
+        <div class="sandbox-panel state-swap active" id="panel-azure" role="tabpanel">
+          <div class="panel-grid">
+            <div class="panel-controls">
+              <h3>Azure Secure Study Notes Portal</h3>
+              <p class="panel-desc">Simulates my Azure Blob Storage portal: Microsoft Entra ID logs who requests access, issues a 15-minute read-only SAS token, and blocks direct file downloads.</p>
+
+              <div class="field-group">
+                <label for="azure-subject">Subject Blob Container</label>
+                <select id="azure-subject" class="control-input">
+                  <option value="computer-security">CS-401 · Computer Security Notes</option>
+                  <option value="operating-systems">CS-302 · xv6 Operating Systems</option>
+                  <option value="cloud-computing">CS-415 · Cloud &amp; Azure Architecture</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <span class="field-label">Requester Identity</span>
+                <div class="seg-control" id="seg-identity">
+                  <span class="pill-indicator" aria-hidden="true"></span>
+                  <button type="button" class="seg-btn active" data-identity="entra">student@iba.edu.pk (Entra ID)</button>
+                  <button type="button" class="seg-btn" data-identity="guest">Unauthenticated Guest</button>
+                </div>
+              </div>
+
+              <div class="action-row">
+                <button type="button" class="btn-primary" id="azure-request-btn">Request View Access</button>
+                <button type="button" class="btn-secondary" id="azure-download-btn">Attempt Download</button>
+                <button type="button" class="btn-secondary" id="azure-expire-btn" disabled>Simulate Expiry</button>
+              </div>
+            </div>
+
+            <div class="panel-output">
+              <div class="output-bar">
+                <span class="mono">SAS_TOKEN_STATUS</span>
+                <span class="mono timer-pill" id="azure-timer">IDLE · NO TOKEN</span>
+              </div>
+              <div class="token-row">
+                <div class="code-box mono state-swap" id="azure-token-box">Click "Request View Access" to generate a time-bounded SAS URL...</div>
+                <button type="button" class="btn-icon copy-btn" id="azure-copy-url" aria-label="Copy SAS URL" disabled>
+                  <span class="copy-icon-wrap state-swap" aria-hidden="true">
+                    <svg class="icon icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    <svg class="icon icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                </button>
+              </div>
+              <div class="output-section state-swap" id="azure-note-preview">
+                <div class="note-lock mono" id="azure-lock-badge">LOCKED · AWAITING ENTRA ID</div>
+                <div class="note-body" id="azure-note-body">Authenticate via Microsoft Entra ID to preview view-only study notes.</div>
+              </div>
+              <div class="output-section">
+                <div class="audit-title mono">OWNER AUDIT LOG (ENTRA ID TRACKING)</div>
+                <ul id="azure-audit-list" class="mono audit-list">
+                  <li>[ready] Waiting for access request...</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sandbox 2: Aura UI Factual Drift Checker -->
+        <div class="sandbox-panel state-swap" id="panel-aura" role="tabpanel" hidden>
+          <div class="panel-grid">
+            <div class="panel-controls">
+              <h3>Aura UI: Factual Drift Verifier</h3>
+              <p class="panel-desc">In our 36-layout benchmark, an LLM generated search layouts from retrieved web sources and drifted on 14 of them. Run the benchmark or inject drift to see the verifier catch it.</p>
+              <div class="meter-block">
+                <div class="meter-row mono">
+                  <span>BENCHMARK AUDIT</span>
+                  <span class="ok" id="aura-bench-counter">36 / 36 CHECKED · 14 / 14 DRIFT CAUGHT</span>
+                </div>
+                <div class="meter-row mono">
+                  <span>AUTOMATED TEST SUITE</span>
+                  <span class="ok">187 TESTS PASSING</span>
+                </div>
+              </div>
+              <div class="action-row">
+                <button type="button" class="btn-primary" id="aura-drift-btn">Inject LLM Fact Drift</button>
+                <button type="button" class="btn-secondary" id="aura-reset-btn">Verify Against Source</button>
+                <button type="button" class="btn-secondary" id="aura-bench-btn">Run 36-Layout Audit</button>
+              </div>
+            </div>
+
+            <div class="panel-output state-swap" id="aura-output-panel">
+              <div class="output-bar">
+                <span class="mono">VERIFIER_STATUS</span>
+                <span class="mono status-pill ok" id="aura-status-pill">VERIFIED · MATCH</span>
+              </div>
+              <div class="output-section">
+                <div class="compare-lbl mono">RETRIEVED SOURCE FACT [SRC-01]</div>
+                <p id="aura-source-text" class="compare-text">SecureCode-FL achieved 80.00% federated accuracy vs. 86.32% centralized across 10 OWASP API Security Top 10 categories on 471 Python samples.</p>
+              </div>
+              <div class="output-section" id="aura-output-box">
+                <div class="compare-lbl mono">GENERATED UI CARD OUTPUT</div>
+                <p id="aura-generated-text" class="compare-text">SecureCode-FL reached <span class="hl-ok" id="aura-claim">80.00% federated accuracy (471 samples)</span> while keeping source code local.</p>
+              </div>
+              <div class="output-section">
+                <div class="audit-title mono">CHECKER DIAGNOSTIC</div>
+                <div id="aura-diag" class="mono diag-ok">PASS: Numeric claim (80.00%, 471 samples) matches SRC-01 verbatim.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sandbox 3: MedAssist PII + HEW Bilingual RTL -->
+        <div class="sandbox-panel state-swap" id="panel-hew" role="tabpanel" hidden>
+          <div class="panel-grid">
+            <div class="panel-controls">
+              <h3>MedAssist PII Guard + HEW Bilingual UI</h3>
+              <p class="panel-desc">Type or test a patient intake message below: MedAssist strips CNIC and phone numbers before calling Gemini and flags emergency phrases deterministically.</p>
+              <div class="field-group">
+                <label for="med-live-input">Live Patient Intake Input (try typing a CNIC or phone)</label>
+                <input type="text" id="med-live-input" class="control-input" value="My CNIC is 42101-8829102-1, call 0309-2668818, experiencing severe chest pain." />
+                <div class="action-row" style="margin-top: 10px;">
+                  <button type="button" class="btn-secondary" id="med-sample-pii">Preset: PII + Emergency</button>
+                  <button type="button" class="btn-secondary" id="med-sample-normal">Preset: Standard Intake</button>
+                </div>
+              </div>
+              <div class="field-group">
+                <span class="field-label">HEW Clinic PWA Language Direction</span>
+                <div class="seg-control" id="seg-lang">
+                  <span class="pill-indicator" aria-hidden="true"></span>
+                  <button type="button" class="seg-btn active" data-lang="en">English (LTR)</button>
+                  <button type="button" class="seg-btn" data-lang="ur">اردو (RTL)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-output">
+              <div class="output-bar">
+                <span class="mono">PRE_LLM_SANITIZER</span>
+                <span class="mono status-pill err" id="med-emergency-pill">EMERGENCY RULE: TRIGGERED</span>
+              </div>
+              <div class="code-box mono sanitized state-swap" id="med-clean-box">SENT TO GEMINI: "My CNIC is [CNIC_REDACTED], call [PHONE_REDACTED], experiencing severe chest pain."</div>
+              <div class="output-section hew-block state-swap" id="hew-card" dir="ltr">
+                <div class="hew-top">
+                  <span class="mono hew-badge">HEW_FOUNDATION · 4 CLINICS</span>
+                  <span class="mono ok">CI: 200+ TESTS PASS</span>
+                </div>
+                <h4 id="hew-title">Book Clinic Appointment</h4>
+                <p id="hew-sub">Unified Patient Health Record · Branch-Isolated · Audit Logged</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Projects & Research Archive -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Systems, AI &amp; Security Builds</h2>
+          <div class="filter-bar" role="group" aria-label="Filter projects by track">
+            <span class="pill-indicator" aria-hidden="true"></span>
+            <button type="button" class="filter-pill active" data-filter="all">All (8)</button>
+            <button type="button" class="filter-pill" data-filter="se">SE &amp; Cloud</button>
+            <button type="button" class="filter-pill" data-filter="ai">AI &amp; ML</button>
+            <button type="button" class="filter-pill" data-filter="sec">Security &amp; OS</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="proj-card" data-cat="se">
+            <div class="proj-top mono"><span>PRODUCTION · HEALTHCARE</span><span>Sep 2026 – Present</span></div>
+            <h3>HEW Foundation 4-Clinic Platform</h3>
+            <p>Unified clinic management system live at <code>app.hewfoundation.org.pk</code>: booking, e-prescriptions, lab results, billing, pharmacy, and bilingual English/Urdu PWA.</p>
+            <div class="accordion">
+              <button type="button" class="acc-trigger mono" aria-expanded="false">
+                <span>Architecture &amp; CI Gate</span>
+                <svg class="icon icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="acc-content">
+                <div class="acc-inner">Next.js, TypeScript, PostgreSQL, Drizzle ORM. Enforces branch-scoped tenant isolation, mutation audit logs, and 200+ automated tests in GitHub Actions with health-check rollback.</div>
+              </div>
+            </div>
+            <div class="tags mono"><span>Next.js</span><span>PostgreSQL</span><span>200+ Tests</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="se sec">
+            <div class="proj-top mono"><span>MICROSOFT AZURE · SECURITY</span><span>2026</span></div>
+            <h3>Azure Secure Study Notes Portal</h3>
+            <p>Multi-subject study notes hosted on Azure Blob Storage with Microsoft Entra ID requester tracking, 15-minute SAS token timers, and view-only/no-download delivery.</p>
+            <div class="accordion">
+              <button type="button" class="acc-trigger mono" aria-expanded="false">
+                <span>Access Control Model</span>
+                <svg class="icon icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="acc-content">
+                <div class="acc-inner">Owner sees exact Entra ID identity of every requester. Short-lived SAS tokens expire in 15 minutes and restrict content-disposition to prevent bulk downloading.</div>
+              </div>
+            </div>
+            <div class="tags mono"><span>Azure Blob</span><span>Entra ID</span><span>15m SAS</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="se ai">
+            <div class="proj-top mono"><span>REAL-TIME AI · TELEMEDICINE</span><span>2026</span></div>
+            <h3>MedAssist: Telemedicine &amp; AI Intake</h3>
+            <p>English/Urdu WebRTC video consultations with an LLM intake chat that strips PII before every API call and triggers deterministic emergency rules.</p>
+            <div class="accordion">
+              <button type="button" class="acc-trigger mono" aria-expanded="false">
+                <span>Live-Model Testing</span>
+                <svg class="icon icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="acc-content">
+                <div class="acc-inner">Node.js, Express, Socket.IO, WebRTC, SQLite, Gemini, Azure. Testing against the live model uncovered and fixed 3 faults missed by mocked tests; 43 automated tests.</div>
+              </div>
+            </div>
+            <div class="tags mono"><span>WebRTC</span><span>Gemini API</span><span>43 Tests</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="ai">
+            <div class="proj-top mono"><span>RAG · VERIFICATION</span><span>2026</span></div>
+            <h3>Aura UI: Cited Search Assistant</h3>
+            <p>Infers cognitive strain from input timing (without storing typed text) and renders cited web search layouts verified against retrieved sources.</p>
+            <div class="accordion">
+              <button type="button" class="acc-trigger mono" aria-expanded="false">
+                <span>Benchmark Results</span>
+                <svg class="icon icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="acc-content">
+                <div class="acc-inner">Python, React. Factual checker caught 14/14 drifted layouts in a 36-layout benchmark; backed by 187 automated tests and a 7-person user pilot.</div>
+              </div>
+            </div>
+            <div class="tags mono"><span>Python</span><span>React</span><span>187 Tests</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="se ai">
+            <div class="proj-top mono"><span>FINAL YEAR PROJECT · QA</span><span>2026 – Present</span></div>
+            <h3>Kenna: Self-Healing GUI Automation</h3>
+            <p>Intent-based Playwright automation that locates controls via a fallback ladder, verifies each screen, and reports failures in plain language.</p>
+            <div class="accordion">
+              <button type="button" class="acc-trigger mono" aria-expanded="false">
+                <span>Harness Audit Note</span>
+                <svg class="icon icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="acc-content">
+                <div class="acc-inner">Node.js, Playwright, LLMs (team of 3). Audited our web/Android UI-drift test harness, uncovered faults in the testbed, and are re-running web experiments on the corrected version.</div>
+              </div>
+            </div>
+            <div class="tags mono"><span>Playwright</span><span>Node.js</span><span>LLMs</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="se sec">
+            <div class="proj-top mono"><span>CLOUD SQL · KERNEL OS</span><span>2025 – 2026</span></div>
+            <h3>LedgerVote &amp; xv6 OS CPU Scheduler</h3>
+            <p>Append-only Azure SQL ledger campus voting with passwordless managed identity; custom C/x86 CPU scheduling algorithms in xv6 with performance benchmarking.</p>
+            <div class="tags mono"><span>Azure SQL</span><span>Managed ID</span><span>C / xv6</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="ai se">
+            <div class="proj-top mono"><span>XAI · FULL-STACK</span><span>2025 – 2026</span></div>
+            <h3>Explainable AI Scorecard &amp; Hostel System</h3>
+            <p>Distilled a 4,441-tree LightGBM credit model (AUC 0.795) into a 6-line scorecard (AUC 0.743) with SHAP/LIME fairness audit; 3NF MySQL (8 tables, 11 stored procedures) hostel app.</p>
+            <div class="tags mono"><span>LightGBM</span><span>SHAP/LIME</span><span>MySQL 3NF</span></div>
+          </article>
+
+          <article class="proj-card" data-cat="ai sec">
+            <div class="proj-top mono"><span>FEDERATED LEARNING · ICICT 2027</span><span>2025 – Present</span></div>
+            <h3>SecureCode-FL &amp; Security Labs</h3>
+            <p>Decentralized vulnerability detection across 10 OWASP API categories (80.00% federated vs. 86.32% centralized) + VS Code extension; Volatility forensics &amp; BGP monitoring.</p>
+            <div class="tags mono"><span>Flower</span><span>TensorFlow</span><span>OWASP</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Research -->
+    <section id="experience" class="section alt-band">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Industry, Security &amp; Teaching</h2>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date mono">Sep 2026 – Present</div>
+            <div class="tl-content">
+              <h3>Software Developer · <span>HEW Foundation (4-Clinic Network)</span></h3>
+              <p>Built unified clinic platform (Next.js, TypeScript, PostgreSQL, Drizzle) with branch isolation, audit logging, bilingual PWA, and 200+ CI-gated tests.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">Jan 2026 – Feb 2026</div>
+            <div class="tl-content">
+              <h3>Security Consultant &amp; Penetration Tester · <span>E-commerce &amp; University ERP</span></h3>
+              <p>Reported 16 OWASP WSTG v4.2 findings on retail e-commerce (hardcoded Supabase keys exposing 28+ tables, RLS gaps, checkout idempotency) and 11 findings (5 Critical, 2FA bypass, SQLi) on University ERP.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">Oct 2025 – Dec 2025</div>
+            <div class="tl-content">
+              <h3>Machine Learning Intern · <span>Tech Horizon (Remote)</span></h3>
+              <p>Built disease-prediction models (Logistic Regression, Random Forest) and medical-imaging CNNs using Transfer Learning (VGG16, ResNet50) in TensorFlow/Keras.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date mono">2024 – Present</div>
+            <div class="tl-content">
+              <h3>Teaching Assistant &amp; Cybersecurity Instructor · <span>IBA Karachi &amp; STEMX</span></h3>
+              <p>Guided 100+ undergraduates in Calculus, Discrete Math, Digital Logic, and Computing; delivered a 5-day web security workshop to 30+ students.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Peer-Reviewed Research &amp; Awards</h2>
+        </div>
+        <div class="pub-highlight">
+          <span class="mono pub-tag">ACCEPTED · ICICT 2027 (SPRINGER LNNS, LONDON)</span>
+          <h3>SecureCode-FL: Federated Learning for Privacy-Preserving Code Vulnerability Detection</h3>
+          <p>S. Baig, <strong>M. Aijaz</strong>, F. Iradat, W. Iqbal. 471-sample Python dataset across 10 OWASP API Security Top 10 classes keeping source code local, plus differential privacy analysis and VS Code extension prototype.</p>
+        </div>
+        <div class="awards-grid">
+          <div class="award-card">
+            <div class="mono award-meta">ROBOTICS · 2026</div>
+            <h4>1st Place, NERC 2026 (NUST CEME)</h4>
+            <p>Plus 2nd Place at IBA Probattle 2026 &amp; Robofest 2.0, and 3rd Place at IEEE Technobolt (PID Line Following Robot).</p>
+          </div>
+          <div class="award-card">
+            <div class="mono award-meta">NATIONAL CERT-PAKISTAN · DEC 2026</div>
+            <h4>CTF Challenge Author</h4>
+            <p>Co-developed "The Cloud Bill YoYo" CTF approved for the National CERT-Pakistan LMS; Certificate of Appreciation (Dec 2026).</p>
+          </div>
+          <div class="award-card">
+            <div class="mono award-meta">CERTIFICATION &amp; RESEARCH</div>
+            <h4>NED Web Engineering &amp; PECA 2016 Study</h4>
+            <p>Certified Web Engineering Professional (ASP.NET MVC, Entity Framework, Web API); co-authored 52-interview / 145-survey cybercrime policy study.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-inner">
+      <div>Maira Aijaz · Karachi, Pakistan · Graduating June 2027</div>
+      <div class="foot-links">
+        <a href="cv/Maira_Graduate_SE_AI_CV.pdf" target="_blank">SE/AI CV</a>
+        <a href="cv/Maira_AI_ML_CV.pdf" target="_blank">AI/ML CV</a>
+        <a href="cv/Maira_Cyber_CV.pdf" target="_blank">Cyber CV</a>
+        <a href="https://www.linkedin.com/in/maira-aijaz-717836379/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Dock -->
+  <nav class="mobile-dock" aria-label="Mobile quick navigation">
+    <a href="#top" class="dock-item active" data-spy="hero">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#sandboxes" class="dock-item" data-spy="sandboxes">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9 3 3-3 3"/><path d="M13 15h3"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
+      <span>Lab</span>
+    </a>
+    <a href="#projects" class="dock-item" data-spy="projects">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Work</span>
+    </a>
+    <button type="button" class="dock-item" id="open-cv-dock">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+      <span>CVs</span>
+    </button>
+  </nav>
+
+  <!-- Native Vaul-style Bottom Sheet / Desktop Modal: CV Hub -->
+  <div class="sheet-backdrop" id="cv-sheet-backdrop" data-open="false" aria-hidden="true">
+    <div class="sheet" id="cv-sheet" role="dialog" aria-modal="true" aria-labelledby="cv-sheet-title">
+      <div class="drag-handle" id="cv-drag-handle" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div>
+          <h3 id="cv-sheet-title">Download Maira's CVs</h3>
+          <p class="sheet-sub">Graphite Charcoal Edition · 1-Page ATS PDFs</p>
+        </div>
+        <button type="button" class="close-btn" id="close-cv-sheet" aria-label="Close CV Hub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="sheet-body">
+        <a class="cv-option" href="cv/Maira_Graduate_SE_AI_CV.pdf" target="_blank">
+          <div>
+            <strong>Graduate SE / AI / Cloud CV</strong>
+            <span>VIDIZMO, Salesflo &amp; Junior Software/AI roles</span>
+          </div>
+          <span class="mono cv-dl">
+            <span>PDF</span>
+            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+        <a class="cv-option" href="cv/Maira_AI_ML_CV.pdf" target="_blank">
+          <div>
+            <strong>AI / Machine Learning CV</strong>
+            <span>Deep Learning, RAG, Federated Learning &amp; XAI</span>
+          </div>
+          <span class="mono cv-dl">
+            <span>PDF</span>
+            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+        <a class="cv-option" href="cv/Maira_Cyber_CV.pdf" target="_blank">
+          <div>
+            <strong>Cybersecurity &amp; AppSec CV</strong>
+            <span>Black-box Pentesting, OWASP, Azure &amp; Research</span>
+          </div>
+          <span class="mono cv-dl">
+            <span>PDF</span>
+            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+        <a class="cv-option" href="cv/Maira_Teaching_CV.pdf" target="_blank">
+          <div>
+            <strong>Teaching &amp; Tutoring CV</strong>
+            <span>IBA TA, STEMX Instructor &amp; O/A Level Tutoring</span>
+          </div>
+          <span class="mono cv-dl">
+            <span>PDF</span>
+            <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Instant Keyboard Command Palette (⌘K) -->
+  <div class="cmd-backdrop" id="cmd-backdrop" hidden>
+    <div class="cmd-box" role="dialog" aria-modal="true" aria-label="Quick command palette">
+      <input type="text" id="cmd-input" class="cmd-input" placeholder="Jump to section, sandbox, or CV..." autocomplete="off" />
+      <ul class="cmd-list" id="cmd-list">
+        <li><button type="button" data-action="scroll" data-target="#sandboxes">Open Interactive Engineering Lab</button></li>
+        <li><button type="button" data-action="scroll" data-target="#projects">Browse Projects Archive</button></li>
+        <li><button type="button" data-action="scroll" data-target="#experience">View Experience Timeline</button></li>
+        <li><button type="button" data-action="scroll" data-target="#research">ICICT 2027 Paper &amp; Awards</button></li>
+        <li><button type="button" data-action="cv">Open CV Hub (4 Graphite PDFs)</button></li>
+        <li><button type="button" data-action="copy-email">Copy Email (mairaaijaz7@gmail.com)</button></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Sonner-style Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
